@@ -2,7 +2,7 @@
 
 A MySQL database design for a company that builds driving simulators and needs to manage version-controlled, configuration-specific manuals. Group project for INSY 661 (Data Management) in the McGill Master of Management in Analytics program, summer 2026.
 
-**Team (Group 2):** Cassie Yang, Cara Yu, Mo Zhou, Renkai Zhu
+**Team:** Cassie Yang, Cara Yu, Mo Zhou, Renkai Zhu
 
 ![ERD](erd.png)
 
